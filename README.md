@@ -1,6 +1,7 @@
 # OpenHIM Core Component
 
 [![Build Status](https://travis-ci.org/jembi/openhim-core-js.png?branch=master)](https://travis-ci.org/jembi/openhim-core-js) [![Dependency Status](https://david-dm.org/jembi/openhim-core-js.png)](https://david-dm.org/jembi/openhim-core-js) [![devDependency Status](https://david-dm.org/jembi/openhim-core-js/dev-status.png)](https://david-dm.org/jembi/openhim-core-js#info=devDependencies) [![codecov](https://codecov.io/gh/jembi/openhim-core-js/branch/master/graph/badge.svg)](https://codecov.io/gh/jembi/openhim-core-js)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Farmageddon%2Fopenhim-core-js.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Farmageddon%2Fopenhim-core-js?ref=badge_shield)
 
 The OpenHIM core component is responsible for providing a single entry-point into an HIE as well as providing the following key features:
 
@@ -189,3 +190,7 @@ All users downloading and using OpenHIM should note the following:
 * Access to the message data stored in OpenHIM’s MongoDB database is controlled by the organization hosting OpenHIM. This organisation must know its responsibilities as a ‘Data Controller’ and potentially other roles, as defined in standard data privacy regulations, such as the General Data Protection Regulation (GDPR) and the South African Protection of Personal Information Act (POPIA). The organisation using OpenHIM is responsible for having the required policies in place to ensure compliance with the applicable laws and regulations in the country where the software is being operated.
 * All message data stored in OpenHIM's MongoDB may be purged at any time by direct commands to the MongoDB database or the use of the data retention feature of OpenHIM channels.
 * Basic data about OpenHIM users (name and email) is stored indefinately so that they may access the OpenHIM console. These users may be removed at any time if they are no longer needed.
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Farmageddon%2Fopenhim-core-js.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Farmageddon%2Fopenhim-core-js?ref=badge_large)
